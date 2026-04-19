@@ -1,0 +1,10 @@
+packages:
+  - client
+  - server
+  - core
+  - benchmark
+
+ignoredBuiltDependencies:
+  - '@biomejs/biome'
+  - '@swc/core'
+  - esbuild
